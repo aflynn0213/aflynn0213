@@ -1,19 +1,23 @@
-# Hi there 👋 I'm Alexander J. Flynn
+# Hi there! 👋 I'm Alexander J. Flynn
 
-Software Engineer in the aerospace industry since 2019 with experience on several programs including avionics simulation, vehicle management systems, and mission management systems.  Particular domains within each of these programs that I've specialized in is digital communication (Link-16), digital signal processing, sensor fusion, electronic warfare, identify friend or foe (IFF), inertial navigation systems/global positioning system (INS/GPS), and flight control systems.
+Software engineer with experience across mission-critical financial systems, avionics, simulation, sensor processing, and distributed real-time software. My professional experience includes:
 
-In addition to software developement responsibilities, I have experience in the Full Software Developement Lifecycle in an AGILE environment, including requirements engineering, creation of design artifacts, hardware/software integration, unit and component automated test developement, human-in-the-loop and hardware-in-the-loop testing, continuous integration and continuous deployment (Jenkins) for both testing infrastructure and production software, along with user interface and tool developement. 
+- **Mastercard** — Developing C++ capabilities for **Debit Switch**, a mission-critical ISO 8583 payment-switching platform on HP NonStop. Experience spans transaction authorization, payment routing, settlement, PIN verification, cryptographic services, distributed event-driven processing, release coordination, CI/CD, and automated C++ testing.
+- **The Boeing Company — Mission Management** — Engineering real-time, dual-redundant avionics software and hardware abstraction adapters using C++ and DDS publish-subscribe messaging. Technical lead for a Vehicle Management System INS/GPS RTOS module under DO-178C, including requirements, architecture, implementation, verification, integration, GNC model integration, production defect resolution, and automated C# regression testing.
+- **The Boeing Company — Avionics Simulation** — Leading software architecture and development for avionics training and simulation capabilities, including malfunction simulation and Electronic Warfare. Developing high-performance C++ for digital communications, sensor fusion, and signal processing, rebuilding test infrastructure, and migrating legacy simulation environments to Docker-based architectures.
+- **The Boeing Company — Systems Analysis** — Developing machine learning and classical probabilistic models for tracking, sensor fusion, navigation, and guidance. Designing avionics architectures for digital communications, digital signal processing, and sensor fusion, and authoring the original Interface Control Document for Link-16 on a USAF warfighter platform.
+
+I have experience across the full software development lifecycle in agile environments, including requirements engineering, architecture, implementation, hardware/software integration, automated testing, continuous integration and deployment, and mission-critical verification and validation.
 
 ## 🎓 Education
 ### M.S. in Engineering Data Analytics & Statistics (Washington University in Saint Louis) 
 - [WashU](https://www.usnews.com/best-colleges/washington-university-in-st-louis-2520)
 - Coursework: Probability and Stochastic Processes, Kalman Filtering, Optimization, Linear Dynamic Systems, Introduction to Machine Learning, Graduate Machine Learning, Artificial Intelligence, Detection and Estimation Theory, Mathematics of Modern Engineering, Data Science Capstone.
-- Classes that applied to the Graduate Certificate in Controls: Probability and Stochastic Processes, Kalman Filtering, Optimization, Linear Dynamic Systems.  (Only one course, Nonlinear Dynamic Systems, shy of receiving the certificate.)
+- Classes that applied to the Graduate Certificate in Controls: Probability and Stochastic Processes, Kalman Filtering, Optimization, Linear Dynamic Systems. (Only one course, Nonlinear Dynamic Systems, shy of receiving the certificate.)
 
 ### B.S. in Electrical Engineering (University of Missouri)
- 
 
-## ⚙️ Tech & tools
+## 🛠️ Tech & tools
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
 ![C](https://img.shields.io/badge/-C-00599C?logo=c&logoColor=white&style=for-the-badge)
@@ -23,10 +27,10 @@ In addition to software developement responsibilities, I have experience in the 
 ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge)
-![GCP](https://img.shields.io/badge/-GCP-F53803?logo=googlecloud&logoColor=white&style=for-the-badge)
+![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white&style=for-the-badge)
 ![Java](https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=for-the-badge)
-![Jenkins](https://img.shields.io/badge/-Jenkins-DAA520?logo=jenkins&logoColor=white&style=for-the-badge)
-![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?logo=mathworks&logoColor=white&style=for-the-badge)
+![Jenkins](https://img.shields.io/badge/-Jenkins-DDA520?logo=jenkins&logoColor=white&style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/-MATLAB-0076A8?logo=Mathworks&logoColor=white&style=for-the-badge)
 ![Simulink](https://img.shields.io/badge/-Simulink-0f4c81?style=for-the-badge)
 ![RHEL](https://img.shields.io/badge/-RHEL-cc0000?logo=redhat&logoColor=white&style=for-the-badge)
 ![ROS](https://img.shields.io/badge/-ROS-CC0000?logo=ros&logoColor=white&style=for-the-badge)
@@ -38,8 +42,8 @@ In addition to software developement responsibilities, I have experience in the 
 - LinkedIn: https://www.linkedin.com/in/alex-flynn-72b500265/  
 - GitHub: https://github.com/aflynn0213
 
-## ⚡ Current
-Ideally, open to roles with some combination of computational mathematics + embedded/real‑time software systems + simulation software or opportunities within the Data Science and AI/ML space.
+## 💬 Current
+Ideally, open to roles with some combination of computational mathematics + embedded/real-time software systems + simulation software or opportunities within the Data Science and AI/ML space.
 
 
 <!-- Optional: GitHub stats / languages -->
